@@ -1,5 +1,5 @@
 import React from "react";
-import Home from "./Home.jsx";  // <- இது correct path-ல இருக்கணும்
+import Home from "./Home.jsx";  
 import "./App.css";
 
 function App() {
